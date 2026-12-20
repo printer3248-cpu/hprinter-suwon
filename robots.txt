@@ -1,6 +1,33 @@
 User-agent: *
 Allow: /
 
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
 Sitemap: https://suwon.hprinter.co.kr/sitemap.xml
 
 #DaumWebMasterTool:563a2f11fcdb563e4f404c7704f9908847bcfc5a3bfe294795505e37c03196b6:NL+/hHI9BCi+CkEzk7qTug==
